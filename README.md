@@ -69,11 +69,11 @@ Manages event durations, branding titles, and Discord Role mappings for earned b
   "start_date": "2026-06-01",
   "bot_admins": [1336348458671673354],
   "branding": {
-    "title": "25 Days of Productivity",
-    "subtitle": "by The Programming Society · IIIT-BH"
+    "title": "30 Days of Productivity",
+    "subtitle": "by The Tech Society · IIIT-BH x IIT-Madras"
   },
   "cp": {
-    "duration_days": 25,
+    "duration_days": 30,
     "announcement_intro": "**Day {day} Coding Challenge** 🚀\n\n",
     "announcement_outro": "\n⏰ **Log your progress using `/submit` between 10:00 PM and 12:00 PM (Noon) IST!**"
   }
