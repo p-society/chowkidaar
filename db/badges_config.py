@@ -3,31 +3,40 @@ from typing import Any, Dict, List, Tuple
 BADGES_CATALOG: List[Dict[str, Any]] = [
     # milestone
     {
-        "key": "day7_done",
-        "name": "Day 7 Done",
-        "description": "Submitted on at least 7 days of the event",
+        "key": "day5_done",
+        "name": "Day 5 Done",
+        "description": "Maintained a 5-day consecutive submission streak",
         "category": "milestone",
         "emoji": "🥉",
         "display_priority": 10,
-        "threshold": 7,
+        "threshold": 5,
     },
     {
-        "key": "day14_done",
-        "name": "Day 14 Done",
-        "description": "Submitted on at least 14 days of the event",
+        "key": "day10_done",
+        "name": "Day 10 Done",
+        "description": "Maintained a 10-day consecutive submission streak",
         "category": "milestone",
         "emoji": "🥈",
         "display_priority": 20,
-        "threshold": 14,
+        "threshold": 10,
     },
     {
-        "key": "day25_done",
-        "name": "Day 25 Done",
-        "description": "Completed the full 25-day challenge",
+        "key": "day20_done",
+        "name": "Day 20 Done",
+        "description": "Maintained a 20-day consecutive submission streak",
         "category": "milestone",
         "emoji": "🥇",
         "display_priority": 30,
-        "threshold": 25,
+        "threshold": 20,
+    },
+    {
+        "key": "day30_done",
+        "name": "Day 30 Done",
+        "description": "Submitted on all 30 distinct days of the event",
+        "category": "milestone",
+        "emoji": "🏆",
+        "display_priority": 40,
+        "threshold": 30,
     },
     # contest
     {
@@ -78,7 +87,7 @@ def sync_badges_to_db() -> None:
     badge_roles = {}
     try:
         if os.path.exists(config_path):
-            with open(config_path, "r") as f:
+            with open(config_path, "r", encoding="utf-8") as f:
                 cfg = json.load(f)
                 badge_roles = cfg.get("badge_roles") or {}
     except Exception as e:

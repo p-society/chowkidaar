@@ -167,11 +167,12 @@ SCHEMA_STATEMENTS = [
 
 SEED_BADGES = [
     # (key, name, description, category, emoji, display_priority)
-    ("day7_done",  "Day 7 Done",  "Submitted on at least 7 days of the event",  "milestone", "🥉", 10),
-    ("day14_done", "Day 14 Done", "Submitted on at least 14 days of the event", "milestone", "🥈", 20),
-    ("day25_done", "Day 25 Done", "Completed the full 25-day challenge",        "milestone", "🥇", 30),
+    ("day5_done", "Day 5 Done", "Maintained a 5-day consecutive submission streak", "milestone", "🥉", 10),
+    ("day10_done", "Day 10 Done", "Maintained a 10-day consecutive submission streak", "milestone", "🥈", 20),
+    ("day20_done", "Day 20 Done", "Maintained a 20-day consecutive submission streak", "milestone", "🥇", 30),
+    ("day30_done", "Day 30 Done", "Submitted on all 30 distinct days of the event", "milestone", "🏆", 40),
     ("contest_participant", "Contest Participant", "Attended at least one LC or CF contest during the event", "contest", "🎯", 15),
-    ("contest_rating_climber", "Rating Climber",   "Gained rating in at least one LC or CF contest",          "contest", "📈", 18),
+    ("contest_rating_climber", "Rating Climber", "Gained rating in at least one LC or CF contest", "contest", "📈", 18),
 ]
 
 def init_db():

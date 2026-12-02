@@ -41,23 +41,23 @@ for p in test_avatar_paths:
             pass
 
 SAMPLES = [
-    ("card_early",     CardData(name="Aman Raj", student_id="B124011", day_progress=3,
+    ("card_early",     CardData(name="Test Stud 1", student_id="TEST001", day_progress=3,
                                 streak=2, total_solved=7, badge_emojis=[], avatar_webp_bytes=avatar_bytes)),
-    ("card_mid",       CardData(name="Aman Raj", student_id="B124011", day_progress=12,
+    ("card_mid",       CardData(name="Test Stud 2", student_id="TEST002", day_progress=12,
                                 streak=5, total_solved=29, badge_emojis=["🥉", "🎯"],
-                                badge_keys=["day7_done", "contest_participant"],
+                                badge_keys=["day5_done", "contest_participant"],
                                 avatar_webp_bytes=avatar_bytes,
                                 custom_line="Halfway there — let's go.")),
-    ("card_late",      CardData(name="Spandan Mishra", student_id="B124002", day_progress=20,
+    ("card_late",      CardData(name="Test Stud 3", student_id="TEST003", day_progress=20,
                                 streak=9, total_solved=51, badge_emojis=["🥉", "🥈", "🎯"],
-                                badge_keys=["day7_done", "day14_done", "contest_participant"],
+                                badge_keys=["day5_done", "day10_done", "contest_participant"],
                                 avatar_webp_bytes=avatar_bytes)),
-    ("card_done",      CardData(name="Spandan Mishra", student_id="B124002", day_progress=25,
-                                streak=25, total_solved=73,
-                                badge_emojis=["🥉", "🥈", "🥇", "🎯", "📈"],
-                                badge_keys=["day7_done", "day14_done", "day25_done", "contest_participant", "contest_rating_climber"],
+    ("card_done",      CardData(name="Test Stud 4", student_id="TEST004", day_progress=30,
+                                streak=30, total_solved=73,
+                                badge_emojis=["🥉", "🥈", "🥇", "🏆", "🎯", "📈"],
+                                badge_keys=["day5_done", "day10_done", "day20_done", "day30_done", "contest_participant", "contest_rating_climber"],
                                 avatar_webp_bytes=avatar_bytes)),
-    ("card_no_badges", CardData(name="New Joiner",   student_id="B124099", day_progress=1,
+    ("card_no_badges", CardData(name="New Joiner",   student_id="TEST005", day_progress=1,
                                 streak=1, total_solved=2, badge_emojis=[], avatar_webp_bytes=avatar_bytes)),
 ]
 

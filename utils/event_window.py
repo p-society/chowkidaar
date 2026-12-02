@@ -28,7 +28,7 @@ _CONFIG_PATH = os.path.join(
 
 @lru_cache(maxsize=1)
 def _load_config() -> dict:
-    with open(_CONFIG_PATH, "r") as f:
+    with open(_CONFIG_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
 
 

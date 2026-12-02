@@ -23,7 +23,7 @@
 
 *   🚀 **Slash Commands**: Uses Discord's Application Commands for interactions (`/submit`, `/profile`, `/status`, `/upcoming`, `/register`).
 *   📊 **Daily Submissions & Progress Logging**: Student activity logger with automatic streak tracking and custom time brackets.
-*   🏆 **Milestone & Badge System**: Automatic badge rewards (e.g. Day 7, Day 14, Day 25) with Discord Role allocation.
+*   🏆 **Milestone & Badge System**: Automatic badge rewards (e.g. Day 5, Day 10, Day 20, Day 30) with Discord Role allocation.
 *   🎨 **Profile Cards**: Generated PNG cards showing student streaks, problems solved, progress bar, and earned medals.
 *   ⏰ **Contest Reminders**: Sends reminders 12 hours and 15 minutes before Codeforces, LeetCode, and CodeChef contests.
 
@@ -66,8 +66,8 @@ All user-customizable parameters are maintained in **JSON config files** under `
 Manages event durations, branding titles, and Discord Role mappings for earned badges:
 ```json
 {
-  "start_date": "2026-06-01",
-  "bot_admins": [1336348458671673354],
+  "start_date": "2026-12-07",
+  "bot_admins": [123456789012345678],
   "branding": {
     "title": "30 Days of Productivity",
     "subtitle": "by The Tech Society · IIIT-BH x IIT-Madras"

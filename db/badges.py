@@ -374,9 +374,14 @@ def check_and_award_milestones(discord_user_id: int, conn=None) -> List[dict]:
     each newly awarded badge (so the caller can announce them in Discord).
     Already-held badges are silently skipped.
 
-    Awarding is **streak-based**: a 7-day consecutive run earns `day7_done`,
-    14-day earns `day14_done`, 25-day earns `day25_done`. Uses max_streak so
-    that once earned, a badge sticks even if the user later breaks their run.
+    Awarding is milestone-based:
+    - Day 5: 5 consecutive submission days
+    - Day 10: 10 consecutive submission days
+    - Day 20: 20 consecutive submission days
+    - Day 30: submissions on all 30 distinct event days
+
+    Uses max_streak so streak-based badges remain earned even if the
+    user later breaks their streak.
     """
     should_close = False
     if not conn:
@@ -393,8 +398,8 @@ def check_and_award_milestones(discord_user_id: int, conn=None) -> List[dict]:
 
         newly_awarded: List[dict] = []
         for threshold, badge_key in MILESTONE_THRESHOLDS:
-            # Day 25 is based on total progress. Others are based on max streak.
-            days = progress_days if badge_key == "day25_done" else streak_days
+            # Day 30 is based on total progress. Others are based on max streak.
+            days = progress_days if badge_key == "day30_done" else streak_days
             if days < threshold:
                 continue
             meta = award_badge(discord_user_id, badge_key, conn=conn)
